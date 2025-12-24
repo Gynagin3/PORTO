@@ -1,0 +1,460 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GLOBAL */
+body {
+  font-family: 'Press Start 2P', monospace;
+  background-color: #87CEEB;
+  overflow-x: hidden;
+}
+
+.home {
+  height: 100vh;
+  position: relative;
+}
+
+/* SKY AREA */
+.sky {
+  height: 85vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+/* CHARACTER (PIXEL STYLE) */
+.character {
+  width: 64px;
+  height: 96px;
+  background-color: #ffcc99;
+  border: 4px solid #000;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+/* Head */
+.character::before {
+  content: '';
+  position: absolute;
+  top: -32px;
+  left: 8px;
+  width: 40px;
+  height: 32px;
+  background-color: #ffcc99;
+  border: 4px solid #000;
+}
+
+/* TEXT */
+.intro h1 {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.intro p {
+  font-size: 12px;
+  margin-bottom: 32px;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.pixel-btn {
+  text-decoration: none;
+  color: #000;
+  background-color: #ffd700;
+  padding: 14px 18px;
+  border: 4px solid #000;
+  box-shadow: 4px 4px 0 #000;
+  transition: all 0.1s ease;
+}
+
+.pixel-btn:hover {
+  box-shadow: 2px 2px 0 #000;
+  transform: translate(2px, 2px);
+}
+
+/* GROUND */
+.ground {
+  height: 15vh;
+  background: repeating-linear-gradient(
+    45deg,
+    #228B22,
+    #228B22 10px,
+    #2e8b57 10px,
+    #2e8b57 20px
+  );
+  border-top: 6px solid #000;
+}
+.character {
+  width: 64px;
+  height: 96px;
+  background-color: #ffcc99;
+  border: 4px solid #000;
+  margin-bottom: 40px;
+  position: relative;
+  animation: idle 1.5s infinite ease-in-out;
+}
+
+/* Idle animation */
+@keyframes idle {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+.jump {
+  animation: jump 0.6s ease-out;
+}
+
+@keyframes jump {
+  0%   { transform: translateY(0); }
+  30%  { transform: translateY(-40px); }
+  60%  { transform: translateY(-40px); }
+  100% { transform: translateY(0); }
+}
+.about {
+  height: 100vh;
+  position: relative;
+}
+
+/* Wood Sign */
+.wood-sign {
+  background-color: #8B5A2B;
+  border: 6px solid #000;
+  padding: 32px;
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+  box-shadow: 6px 6px 0 #000;
+}
+
+.wood-sign h2 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.wood-sign p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #fff;
+}
+/*SKILL */
+.pixel-skills {
+  background: #87CEEB;
+  padding: 60px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+
+/* GRID */
+.pixel-skill-grid {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* CARD */
+.pixel-card {
+  background: #2b2b2b;
+  color: #fff;
+  border: 6px solid #000;
+  box-shadow: 6px 6px 0 #000;
+  padding: 20px;
+}
+
+/* Highlight utama */
+.pixel-card.highlight {
+  border-color: #ffd700;
+}
+
+/* TITLE */
+.pixel-card h3 {
+  font-size: 12px;
+  margin-bottom: 10px;
+  color: #ffd700;
+}
+
+/* DESC */
+.pixel-card .desc {
+  font-size: 9px;
+  margin-bottom: 12px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* LIST */
+.pixel-card ul {
+  padding-left: 16px;
+}
+
+.pixel-card li {
+  font-size: 9px;
+  margin-bottom: 6px;
+}
+
+/* HOVER (GAME FEEL) */
+.pixel-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 #000;
+}
+
+/* Portal Area */
+.portal-area {
+  background-color: #1c1c1c;
+  border: 6px solid #000;
+  padding: 32px;
+  max-width: 800px;
+  margin: auto;
+  box-shadow: 6px 6px 0 #000;
+  color: #fff;
+  text-align: center;
+}
+
+.portal-area h2 {
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+/* Portal Grid */
+.portals {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+}
+
+/* Portal */
+.portal {
+  background-color: #6a0dad;
+  border: 4px solid #000;
+  padding: 20px 10px;
+  text-decoration: none;
+  color: #fff;
+  box-shadow: 4px 4px 0 #000;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.portal span {
+  display: block;
+  font-size: 10px;
+  margin-bottom: 8px;
+}
+
+.portal small {
+  font-size: 8px;
+  opacity: 0.8;
+}
+
+/* Hover Effect */
+.portal:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #000;
+  background-color: #8a2be2;
+}
+.experience {
+  height: 100vh;
+  position: relative;
+}
+
+/* Trophy Room */
+.trophy-room {
+  background-color: #3b2f2f;
+  border: 6px solid #000;
+  padding: 32px;
+  max-width: 700px;
+  margin: auto;
+  box-shadow: 6px 6px 0 #000;
+  color: #fff;
+}
+
+.trophy-room h2 {
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* Trophy Item */
+.trophy {
+  background-color: #c9a227;
+  color: #000;
+  border: 4px solid #000;
+  padding: 12px;
+  margin-bottom: 14px;
+  box-shadow: 4px 4px 0 #000;
+  font-size: 10px;
+}
+.contact {
+  height: 100vh;
+  position: relative;
+}
+
+/* NPC Area */
+.npc-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+/* NPC */
+.npc {
+  width: 64px;
+  height: 96px;
+  background-color: #ffcc99;
+  border: 4px solid #000;
+}
+
+/* Dialog Box */
+.dialog-box {
+  background-color: #ffffff;
+  border: 6px solid #000;
+  padding: 24px;
+  box-shadow: 6px 6px 0 #000;
+  max-width: 420px;
+  text-align: center;
+}
+
+.dialog-box p {
+  font-size: 12px;
+  margin-bottom: 16px;
+}
+
+/* Contact Buttons */
+.contact-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #222;
+  border: 4px solid #000;
+  padding: 10px 16px;
+  display: flex;
+  gap: 12px;
+  z-index: 999;
+  box-shadow: 4px 4px 0 #000;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 8px;
+}
+
+.navbar a:hover {
+  color: #ffd700;
+}
+html {
+  scroll-behavior: smooth;
+}
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .portal-area,
+  .inventory,
+  .trophy-room,
+  .wood-sign,
+  .dialog-box {
+    width: 90%;
+  }
+
+  .intro h1 {
+    font-size: 14px;
+  }
+}
+.character.photo {
+  width: 96px;
+  height: 96px;
+  border: 6px solid #000;
+  background-color: #ffd1a4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  box-shadow: 6px 6px 0 #000;
+}
+
+/* Foto di dalam frame */
+.character.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: pixelated;
+}
+
+/*DETAIL PROJEK */
+.project-detail {
+  min-height: 100vh;
+  background: #87CEEB;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ui-panel.project-panel {
+  background-color: #2b2b2b;
+  color: #fff;
+  border: 6px solid #000;
+  padding: 24px;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 6px 6px 0 #000;
+}
+
+.project-panel h2 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.project-sub {
+  font-size: 9px;
+  opacity: 0.8;
+  margin-bottom: 16px;
+}
+
+.project-section {
+  margin-bottom: 16px;
+}
+
+.project-section h3 {
+  font-size: 10px;
+  margin-bottom: 6px;
+}
+
+.project-section p {
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.project-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
